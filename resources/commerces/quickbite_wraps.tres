@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=14 format=3 uid="uid://kvroe1hwpxqr"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_wwba0"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_d5mkw"]
+[ext_resource type="Resource" uid="uid://6w8gjismn7uy" path="res://resources/items/sandwich.tres" id="3_d3ppy"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="4_6xlpw"]
+[ext_resource type="Resource" uid="uid://e3sbk3m7liu4" path="res://resources/items/wrap.tres" id="5_xr4i5"]
+[ext_resource type="Resource" uid="uid://co6qwrxxfpmrc" path="res://resources/items/burger_combo.tres" id="6_h75nu"]
+[ext_resource type="Resource" uid="uid://by0c7oucukd4m" path="res://resources/items/chips.tres" id="7_r8ury"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="8_bk4ra"]
+[ext_resource type="Resource" uid="uid://cmk1h5k5dxtg6" path="res://resources/jobs/prep_cook.tres" id="9_4sbt7"]
+[ext_resource type="Resource" uid="uid://buhq1aa0i1yfe" path="res://resources/jobs/counter_service.tres" id="10_ghr1h"]
+[ext_resource type="Resource" uid="uid://82kdv0x2ehw8" path="res://resources/jobs/dish_station.tres" id="11_ckbkr"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="12_03so0"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="13_qnaef"]
+
+[resource]
+script = ExtResource("13_qnaef")
+id = &"quickbite_wraps"
+display_name = "QuickBite Wraps"
+description = "Fast food with serious rhythm—orders land like a dance routine when it’s busy."
+icon = ExtResource("1_wwba0")
+opening_hours = "Mon–Thu 11:00–22:00 · Fri–Sat 11:00–01:00 · Sun 12:00–21:00"
+items = Array[ExtResource("2_d5mkw")]([ExtResource("3_d3ppy"), ExtResource("4_6xlpw"), ExtResource("5_xr4i5"), ExtResource("6_h75nu"), ExtResource("7_r8ury")])
+possible_jobs = Array[ExtResource("8_bk4ra")]([ExtResource("9_4sbt7"), ExtResource("10_ghr1h"), ExtResource("11_ckbkr"), ExtResource("12_03so0")])
+job_chance = 0.76

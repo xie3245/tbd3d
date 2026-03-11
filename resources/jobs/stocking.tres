@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://c3wcemmt5rucx"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_4qfqo"]
+
+[resource]
+script = ExtResource("1_4qfqo")
+id = &"stocking"
+titles = PackedStringArray("Shelf Stocking", "Aisle Support", "Backroom Support", "Inventory Refill")
+snippet_pool = PackedStringArray("A neat display looks oddly satisfying.", "Someone compliments how organized everything looks.", "A new favorite snack gets noticed in passing.", "Everything ends up aligned... briefly.")
+pay_min = 1.2
+pay_max = 2.0
+energy_cost = 140
+skills = PackedStringArray("endurance", "focus")

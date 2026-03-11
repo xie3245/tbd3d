@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=12 format=3 uid="uid://b4ga2nuahkwp6"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_h1dj7"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_pc4d4"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="3_a5hxx"]
+[ext_resource type="Resource" uid="uid://by0c7oucukd4m" path="res://resources/items/chips.tres" id="4_gt8ha"]
+[ext_resource type="Resource" uid="uid://bih0a5w581ujh" path="res://resources/items/popcorn.tres" id="5_w84iy"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="6_7v4e4"]
+[ext_resource type="Resource" uid="uid://bdg6ubrl3ux30" path="res://resources/jobs/event_crew.tres" id="7_vvhlx"]
+[ext_resource type="Resource" uid="uid://olyvistro0uh" path="res://resources/jobs/venue_attendant.tres" id="8_xqhbe"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="9_wa6wj"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="10_suav6"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="11_b3qcn"]
+
+[resource]
+script = ExtResource("11_b3qcn")
+id = &"tiny_stage_venue"
+display_name = "Tiny Stage Venue"
+description = "A small room with big energy—every event feels like it could become a local legend."
+icon = ExtResource("1_h1dj7")
+opening_hours = "Wed–Thu 17:00–23:00 · Fri–Sat 17:00–01:00 · Sun 16:00–22:00 · Mon/Tue closed"
+items = Array[ExtResource("2_pc4d4")]([ExtResource("3_a5hxx"), ExtResource("4_gt8ha"), ExtResource("5_w84iy")])
+possible_jobs = Array[ExtResource("6_7v4e4")]([ExtResource("7_vvhlx"), ExtResource("8_xqhbe"), ExtResource("9_wa6wj"), ExtResource("10_suav6")])
+job_chance = 0.6

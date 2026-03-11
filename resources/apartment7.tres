@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Apartment" load_steps=3 format=3 uid="uid://rjajlmiej0ki"]
+
+[ext_resource type="PackedScene" uid="uid://chwsat8knb1qt" path="res://models/commercial_buildings/building-j.glb" id="1_0tikv"]
+[ext_resource type="Script" uid="uid://b0awf1o2gojsd" path="res://scripts/apartmentResource.gd" id="1_nhnxn"]
+
+[resource]
+script = ExtResource("1_nhnxn")
+adults = 10
+children = 6
+model = ExtResource("1_0tikv")
+metadata/_custom_type_script = "uid://lubm6wvxn1ke"

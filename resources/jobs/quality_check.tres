@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://uafi6d6ossq0"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_t040l"]
+
+[resource]
+script = ExtResource("1_t040l")
+id = &"quality_check"
+titles = PackedStringArray("Quality Check", "Stock Sorting", "Crate Unload", "Display Setup")
+snippet_pool = PackedStringArray("A tidy display makes the whole aisle feel brighter.", "Someone asks how it always looks this neat.", "A crate opens and the place suddenly smells better.", "Everything gets arranged with surprising precision.")
+pay_min = 1.2
+pay_max = 2.2
+energy_cost = 180
+skills = PackedStringArray("focus", "routine")

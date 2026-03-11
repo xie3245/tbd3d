@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://dfvxifnnca85s"]
+
+[ext_resource type="Script" uid="uid://bv36a5hm6y6b4" path="res://scripts/houseInstance.gd" id="1_d7po0"]
+
+[node name="House" type="Node3D"]
+script = ExtResource("1_d7po0")
+highlight_on_click = null
+selection_group = null

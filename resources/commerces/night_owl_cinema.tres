@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=11 format=3 uid="uid://c0co8lrnt4xtf"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_wyh01"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_r24k6"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="3_j8hm1"]
+[ext_resource type="Resource" uid="uid://bih0a5w581ujh" path="res://resources/items/popcorn.tres" id="3_qkppr"]
+[ext_resource type="Resource" uid="uid://by0c7oucukd4m" path="res://resources/items/chips.tres" id="4_l5b0c"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_qkppr"]
+[ext_resource type="Resource" uid="uid://olyvistro0uh" path="res://resources/jobs/venue_attendant.tres" id="5_l5b0c"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="6_xog5w"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="7_81b2a"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_6kgvw"]
+
+[resource]
+script = ExtResource("8_6kgvw")
+id = &"night_owl_cinema"
+display_name = "Night Owl Cinema"
+description = "Posters, soft lighting, and the uncanny talent to sell popcorn at exactly the right moments."
+icon = ExtResource("1_wyh01")
+opening_hours = "Mon–Thu 17:00–23:00 · Fri 17:00–01:00 · Sat 14:00–01:00 · Sun 14:00–22:00"
+items = Array[ExtResource("2_r24k6")]([ExtResource("3_j8hm1"), ExtResource("3_qkppr"), ExtResource("4_l5b0c")])
+possible_jobs = Array[ExtResource("4_qkppr")]([ExtResource("5_l5b0c"), ExtResource("6_xog5w"), ExtResource("7_81b2a")])
+job_chance = 0.66

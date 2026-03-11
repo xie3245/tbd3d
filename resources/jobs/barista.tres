@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://dhprjslgmn8yu"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_bflnd"]
+
+[resource]
+script = ExtResource("1_bflnd")
+id = &"barista"
+titles = PackedStringArray("Barista Shift", "Coffee Bar Support", "Espresso Station Helper", "Coffee Rush Assist")
+snippet_pool = PackedStringArray("You pull a shot that looks… professional.", "A customer calls your coffee “exactly what I needed.”", "You nail the foam. Twice.", "Someone asks for your recommendation like you’re an expert.")
+pay_min = 1.2
+pay_max = 2.2
+energy_cost = 100
+skills = PackedStringArray("customer_service", "focus")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://4mea5ypuaw67"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_icd4k"]
+
+[resource]
+script = ExtResource("1_icd4k")
+id = &"service_attendant"
+titles = PackedStringArray("Service Attendant", "Customer Assist", "Supply Restock", "Workstation Reset")
+snippet_pool = PackedStringArray("Everything runs smoothly with quiet efficiency.", "Someone offers a quick, genuine thanks.", "Neat stacks appear where chaos used to be.", "The shift ends with time to spare and a clean workspace.")
+pay_min = 1.2
+pay_max = 2.2
+energy_cost = 190
+skills = PackedStringArray("routine", "customer_service")

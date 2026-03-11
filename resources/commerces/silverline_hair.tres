@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=9 format=3 uid="uid://dh728p6nqpqdq"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_h10ko"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_tyvrf"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_ym0ik"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_8ry73"]
+[ext_resource type="Resource" uid="uid://dtxpnhxaw3hp1" path="res://resources/jobs/reception.tres" id="5_biq3n"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="6_ap2w0"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="7_mnyw4"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_km0p2"]
+
+[resource]
+script = ExtResource("8_km0p2")
+id = &"silverline_hair"
+display_name = "Silverline Hair Studio"
+description = "Clean mirrors, gentle chatter, and a schedule that runs like a well-rehearsed show."
+icon = ExtResource("1_h10ko")
+opening_hours = "Tue–Fri 09:00–18:30 · Sat 08:00–15:00 · Sun/Mon closed"
+items = Array[ExtResource("2_tyvrf")]([ExtResource("3_ym0ik")])
+possible_jobs = Array[ExtResource("4_8ry73")]([ExtResource("5_biq3n"), ExtResource("6_ap2w0"), ExtResource("7_mnyw4")])
+job_chance = 0.45

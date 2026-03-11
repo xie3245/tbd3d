@@ -1,0 +1,163 @@
+[gd_scene load_steps=38 format=3 uid="uid://3eh0y17nxb6j"]
+
+[ext_resource type="ArrayMesh" uid="uid://1fxj4qo1kpe4" path="res://models/road_tiles/roadTile_001.obj" id="1_cq27t"]
+[ext_resource type="ArrayMesh" uid="uid://cn7m1e80etwvd" path="res://models/road_tiles/roadTile_002.obj" id="2_ra600"]
+[ext_resource type="ArrayMesh" uid="uid://cxhpswjx8bmyp" path="res://models/road_tiles/roadTile_003.obj" id="3_6he4k"]
+[ext_resource type="ArrayMesh" uid="uid://c2me30adxu6lt" path="res://models/road_tiles/roadTile_004.obj" id="4_poflb"]
+[ext_resource type="ArrayMesh" uid="uid://cq1nnumf3pvm1" path="res://models/road_tiles/roadTile_005.obj" id="5_rdugo"]
+[ext_resource type="ArrayMesh" uid="uid://drnwnxpywxaov" path="res://models/road_tiles/roadTile_006.obj" id="6_1b0h6"]
+[ext_resource type="ArrayMesh" uid="uid://d4krffbt2bhgm" path="res://models/road_tiles/roadTile_007.obj" id="7_04nsx"]
+[ext_resource type="ArrayMesh" uid="uid://88xrustj1kjo" path="res://models/road_tiles/roadTile_008.obj" id="8_npmlj"]
+[ext_resource type="ArrayMesh" uid="uid://bsujgofahnp44" path="res://models/road_tiles/roadTile_009.obj" id="9_8voiq"]
+[ext_resource type="ArrayMesh" uid="uid://ht524j6euswa" path="res://models/road_tiles/roadTile_010.obj" id="10_i20cj"]
+[ext_resource type="ArrayMesh" uid="uid://wxhkkc58qp3n" path="res://models/road_tiles/roadTile_011.obj" id="11_l1nne"]
+[ext_resource type="ArrayMesh" uid="uid://bdm2utbqf1teq" path="res://models/road_tiles/roadTile_012.obj" id="12_qui16"]
+[ext_resource type="ArrayMesh" uid="uid://cdp4d8obw5w6c" path="res://models/road_tiles/roadTile_013.obj" id="13_wdow1"]
+[ext_resource type="ArrayMesh" uid="uid://cq808mb4hq617" path="res://models/road_tiles/roadTile_014.obj" id="14_gj27u"]
+[ext_resource type="ArrayMesh" uid="uid://c0vffskg2n3kd" path="res://models/road_tiles/roadTile_015.obj" id="15_wnyx8"]
+[ext_resource type="ArrayMesh" uid="uid://bijdx15j1j68c" path="res://models/road_tiles/roadTile_016.obj" id="16_7o5f8"]
+[ext_resource type="ArrayMesh" uid="uid://d2bg6ufpvms5e" path="res://models/road_tiles/roadTile_017.obj" id="17_srwxm"]
+[ext_resource type="ArrayMesh" uid="uid://brg2e6da0hces" path="res://models/road_tiles/roadTile_018.obj" id="18_be1a7"]
+[ext_resource type="ArrayMesh" uid="uid://bq2fsoo65ycup" path="res://models/road_tiles/roadTile_021.obj" id="19_cut41"]
+[ext_resource type="ArrayMesh" uid="uid://gfayxubsvotq" path="res://models/road_tiles/roadTile_022.obj" id="20_7wh0f"]
+[ext_resource type="ArrayMesh" uid="uid://cvdsxcwdxb32s" path="res://models/road_tiles/roadTile_023.obj" id="21_rtwxv"]
+[ext_resource type="ArrayMesh" uid="uid://dpmpemwgc1b2i" path="res://models/road_tiles/roadTile_024.obj" id="22_6e1us"]
+[ext_resource type="ArrayMesh" uid="uid://cmyu6xuoevp6i" path="res://models/road_tiles/roadTile_025.obj" id="23_a1rn3"]
+[ext_resource type="ArrayMesh" uid="uid://wg3jbuwtft36" path="res://models/road_tiles/roadTile_163.obj" id="24_ra600"]
+[ext_resource type="ArrayMesh" uid="uid://c85b40gecjx07" path="res://models/road_tiles/roadTile_034.obj" id="25_rdugo"]
+[ext_resource type="ArrayMesh" uid="uid://b3tm63mesklqe" path="res://models/road_tiles/roadTile_098.obj" id="26_1b0h6"]
+[ext_resource type="ArrayMesh" uid="uid://cwwntgqawsqlu" path="res://models/road_tiles/roadTile_104.obj" id="27_04nsx"]
+[ext_resource type="ArrayMesh" uid="uid://bdhwg3c7f1ek2" path="res://models/road_tiles/roadTile_150.obj" id="28_04nsx"]
+[ext_resource type="ArrayMesh" uid="uid://ci27dcid4vno7" path="res://models/road_tiles/roadTile_162.obj" id="29_npmlj"]
+[ext_resource type="ArrayMesh" uid="uid://d15ceyni8igv4" path="res://models/city_kit_roads/road-crossroad-barrier.obj" id="30_wnyx8"]
+[ext_resource type="ArrayMesh" uid="uid://d4kukn2i14bqe" path="res://models/city_kit_roads/road-bend.obj" id="31_7o5f8"]
+[ext_resource type="ArrayMesh" uid="uid://dqq64cftwmmbm" path="res://models/city_kit_roads/road-driveway-single.obj" id="32_srwxm"]
+[ext_resource type="ArrayMesh" uid="uid://cnuf08elqh0es" path="res://models/city_kit_roads/road-straight.obj" id="33_be1a7"]
+[ext_resource type="ArrayMesh" uid="uid://pxjs7uc6r8fk" path="res://models/city_kit_roads/road-intersection-line.obj" id="34_cut41"]
+[ext_resource type="ArrayMesh" uid="uid://dymeljugsc7f1" path="res://models/city_kit_roads/road-crossroad.obj" id="35_7wh0f"]
+[ext_resource type="ArrayMesh" uid="uid://t6ksvvnbhkod" path="res://models/city_kit_roads/road-crossroad-path.obj" id="36_rtwxv"]
+[ext_resource type="ArrayMesh" uid="uid://bswiahmgdubml" path="res://models/city_kit_roads/tile-low.obj" id="37_6e1us"]
+
+[node name="tiles" type="Node3D"]
+
+[node name="roadTile_001" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_cq27t")
+
+[node name="roadTile_002" type="MeshInstance3D" parent="."]
+mesh = ExtResource("2_ra600")
+
+[node name="roadTile_003" type="MeshInstance3D" parent="."]
+mesh = ExtResource("3_6he4k")
+skeleton = NodePath("../roadTile_002")
+
+[node name="roadTile_004" type="MeshInstance3D" parent="."]
+mesh = ExtResource("4_poflb")
+skeleton = NodePath("../roadTile_003")
+
+[node name="roadTile_005" type="MeshInstance3D" parent="."]
+mesh = ExtResource("5_rdugo")
+skeleton = NodePath("../roadTile_004")
+
+[node name="roadTile_006" type="MeshInstance3D" parent="."]
+mesh = ExtResource("6_1b0h6")
+skeleton = NodePath("../roadTile_005")
+
+[node name="roadTile_007" type="MeshInstance3D" parent="."]
+mesh = ExtResource("7_04nsx")
+skeleton = NodePath("../roadTile_006")
+
+[node name="roadTile_008" type="MeshInstance3D" parent="."]
+mesh = ExtResource("8_npmlj")
+skeleton = NodePath("../roadTile_007")
+
+[node name="roadTile_009" type="MeshInstance3D" parent="."]
+mesh = ExtResource("9_8voiq")
+skeleton = NodePath("../roadTile_008")
+
+[node name="roadTile_010" type="MeshInstance3D" parent="."]
+mesh = ExtResource("10_i20cj")
+
+[node name="roadTile_011" type="MeshInstance3D" parent="."]
+mesh = ExtResource("11_l1nne")
+skeleton = NodePath("../roadTile_010")
+
+[node name="roadTile_012" type="MeshInstance3D" parent="."]
+mesh = ExtResource("12_qui16")
+skeleton = NodePath("../roadTile_011")
+
+[node name="roadTile_013" type="MeshInstance3D" parent="."]
+mesh = ExtResource("13_wdow1")
+skeleton = NodePath("../roadTile_012")
+
+[node name="roadTile_014" type="MeshInstance3D" parent="."]
+mesh = ExtResource("14_gj27u")
+skeleton = NodePath("../roadTile_013")
+
+[node name="roadTile_015" type="MeshInstance3D" parent="."]
+mesh = ExtResource("15_wnyx8")
+
+[node name="roadTile_016" type="MeshInstance3D" parent="."]
+mesh = ExtResource("16_7o5f8")
+
+[node name="roadTile_017" type="MeshInstance3D" parent="."]
+mesh = ExtResource("17_srwxm")
+
+[node name="roadTile_018" type="MeshInstance3D" parent="."]
+mesh = ExtResource("18_be1a7")
+
+[node name="roadTile_021" type="MeshInstance3D" parent="."]
+mesh = ExtResource("19_cut41")
+
+[node name="roadTile_022" type="MeshInstance3D" parent="."]
+mesh = ExtResource("20_7wh0f")
+
+[node name="roadTile_023" type="MeshInstance3D" parent="."]
+mesh = ExtResource("21_rtwxv")
+
+[node name="roadTile_024" type="MeshInstance3D" parent="."]
+mesh = ExtResource("22_6e1us")
+
+[node name="roadTile_025" type="MeshInstance3D" parent="."]
+mesh = ExtResource("23_a1rn3")
+
+[node name="roadTile_163" type="MeshInstance3D" parent="."]
+mesh = ExtResource("24_ra600")
+
+[node name="roadTile_034" type="MeshInstance3D" parent="."]
+mesh = ExtResource("25_rdugo")
+
+[node name="roadTile_098" type="MeshInstance3D" parent="."]
+mesh = ExtResource("26_1b0h6")
+
+[node name="roadTile_104" type="MeshInstance3D" parent="."]
+mesh = ExtResource("27_04nsx")
+
+[node name="roadTile_150" type="MeshInstance3D" parent="."]
+mesh = ExtResource("28_04nsx")
+
+[node name="roadTile_162" type="MeshInstance3D" parent="."]
+mesh = ExtResource("29_npmlj")
+
+[node name="road1" type="MeshInstance3D" parent="."]
+mesh = ExtResource("30_wnyx8")
+
+[node name="road2" type="MeshInstance3D" parent="."]
+mesh = ExtResource("31_7o5f8")
+
+[node name="road3" type="MeshInstance3D" parent="."]
+mesh = ExtResource("32_srwxm")
+
+[node name="road4" type="MeshInstance3D" parent="."]
+mesh = ExtResource("33_be1a7")
+
+[node name="road5" type="MeshInstance3D" parent="."]
+mesh = ExtResource("34_cut41")
+
+[node name="road6" type="MeshInstance3D" parent="."]
+mesh = ExtResource("35_7wh0f")
+
+[node name="road7" type="MeshInstance3D" parent="."]
+mesh = ExtResource("36_rtwxv")
+
+[node name="road8" type="MeshInstance3D" parent="."]
+mesh = ExtResource("37_6e1us")

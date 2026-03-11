@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://resnp3avt1jp"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_rhmb2"]
+
+[resource]
+script = ExtResource("1_rhmb2")
+id = &"delivery"
+titles = PackedStringArray("Local Delivery", "Courier Run", "Drop-off Support", "Route Runner")
+snippet_pool = PackedStringArray("Shortcuts around town feel like secret passages.", "A friendly dog approves the route.", "Timing works out perfectly for once.", "Thanks arrive like the package was treasure.")
+pay_min = 1.4
+pay_max = 2.6
+energy_cost = 160
+skills = PackedStringArray("navigation", "endurance")

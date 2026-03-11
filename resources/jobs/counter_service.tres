@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://buhq1aa0i1yfe"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_76rxm"]
+
+[resource]
+script = ExtResource("1_76rxm")
+id = &"counter_service"
+titles = PackedStringArray("Counter Service", "Order Support", "Service Line Support", "Prep Support")
+snippet_pool = PackedStringArray("Orders line up and somehow flow smoothly.", "A customer leaves with a noticeably better mood.", "Everything lands on the tray like it was rehearsed.", "One polite compliment carries the whole shift.")
+pay_min = 1.2
+pay_max = 2.2
+energy_cost = 110
+skills = PackedStringArray("customer_service", "focus")

@@ -1,0 +1,13 @@
+[gd_resource type="Environment" load_steps=3 format=3 uid="uid://c8l1ideprm7pi"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_nv4qx"]
+
+[sub_resource type="Sky" id="Sky_nv4qx"]
+sky_material = SubResource("ProceduralSkyMaterial_nv4qx")
+
+[resource]
+background_mode = 2
+background_energy_multiplier = 2.32
+sky = SubResource("Sky_nv4qx")
+ambient_light_source = 3
+ambient_light_color = Color(1, 1, 1, 0.64705884)

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=9 format=3 uid="uid://b0dab0mj5s1qa"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_a3wew"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_quu3q"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_qnblt"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_x20m3"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="5_4kw33"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="6_lr8nq"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="7_x081g"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_8twuo"]
+
+[resource]
+script = ExtResource("8_8twuo")
+id = &"staple_sons_print"
+display_name = "Staple & Sons Print"
+description = "Prints, copies, and a stapler that disappears like it has hobbies outside work."
+icon = ExtResource("1_a3wew")
+opening_hours = "Mon–Fri 08:00–18:00 · Sat 09:00–13:00 · Sun closed"
+items = Array[ExtResource("2_quu3q")]([ExtResource("3_qnblt")])
+possible_jobs = Array[ExtResource("4_x20m3")]([ExtResource("5_4kw33"), ExtResource("6_lr8nq"), ExtResource("7_x081g")])
+job_chance = 0.6

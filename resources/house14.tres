@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="House" load_steps=3 format=3 uid="uid://dyipwcmfpcayb"]
+
+[ext_resource type="PackedScene" uid="uid://cjveroguen5fa" path="res://models/suburban/building-type-o.glb" id="1_qej5d"]
+[ext_resource type="Script" uid="uid://dii64yyq3arkv" path="res://scripts/houseResource.gd" id="2_n4j8i"]
+
+[resource]
+script = ExtResource("2_n4j8i")
+adults = 2
+children = 3
+model = ExtResource("1_qej5d")
+metadata/_custom_type_script = "uid://lubm6wvxn1ke"

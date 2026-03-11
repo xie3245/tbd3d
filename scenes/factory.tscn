@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0p2blpiq173n"]
+
+[ext_resource type="Script" uid="uid://bobsdsks4v5xd" path="res://scripts/factoryInstance.gd" id="1_r3gb1"]
+
+[node name="Factory" type="Node3D"]
+script = ExtResource("1_r3gb1")
+highlight_on_click = null
+selection_group = null

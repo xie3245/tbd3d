@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=13 format=3 uid="uid://cxkxybq5g0mg1"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_cip7o"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_rs3ua"]
+[ext_resource type="Resource" uid="uid://6w8gjismn7uy" path="res://resources/items/sandwich.tres" id="3_g5uon"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="4_jsmvr"]
+[ext_resource type="Resource" uid="uid://b4b1qa3wtevor" path="res://resources/items/fruit_cup.tres" id="5_lgfc6"]
+[ext_resource type="Resource" uid="uid://dmf61llv4bsfy" path="res://resources/items/pastry.tres" id="6_rlh4r"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="7_cu00v"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="8_nqugo"]
+[ext_resource type="Resource" uid="uid://uafi6d6ossq0" path="res://resources/jobs/quality_check.tres" id="9_o2hn2"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="10_pr3q4"]
+[ext_resource type="Resource" uid="uid://resnp3avt1jp" path="res://resources/jobs/delivery.tres" id="11_do87o"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="12_gy0wg"]
+
+[resource]
+script = ExtResource("12_gy0wg")
+id = &"harborline_market_stall"
+display_name = "Harborline Market Stall"
+description = "Seasonal goods, quick smiles, and a table that becomes an art display when arranged just right."
+icon = ExtResource("1_cip7o")
+opening_hours = "Fri 12:00–18:00 · Sat 09:00–16:00 · Sun 10:00–14:00 · Mon–Thu closed"
+items = Array[ExtResource("2_rs3ua")]([ExtResource("3_g5uon"), ExtResource("4_jsmvr"), ExtResource("5_lgfc6"), ExtResource("6_rlh4r")])
+possible_jobs = Array[ExtResource("7_cu00v")]([ExtResource("8_nqugo"), ExtResource("9_o2hn2"), ExtResource("10_pr3q4"), ExtResource("11_do87o")])
+job_chance = 0.58

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=10 format=3 uid="uid://sff7bg0jro4c"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_8u0ek"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_vfltc"]
+[ext_resource type="Resource" uid="uid://6w8gjismn7uy" path="res://resources/items/sandwich.tres" id="3_nlaao"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_ngh2d"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="5_0hwex"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="6_cifh8"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="7_ytr2j"]
+[ext_resource type="Resource" uid="uid://uafi6d6ossq0" path="res://resources/jobs/quality_check.tres" id="8_nyl3k"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="9_w236g"]
+
+[resource]
+script = ExtResource("9_w236g")
+id = &"bluebird_pet_shop"
+display_name = "Bluebird Pet Shop"
+description = "Friendly faces, tiny paws, and a bell that rings like it owns the place."
+icon = ExtResource("1_8u0ek")
+opening_hours = "Mon–Fri 10:00–18:00 · Sat 10:00–16:00 · Sun closed"
+items = Array[ExtResource("2_vfltc")]([ExtResource("3_nlaao")])
+possible_jobs = Array[ExtResource("4_ngh2d")]([ExtResource("5_0hwex"), ExtResource("6_cifh8"), ExtResource("7_ytr2j"), ExtResource("8_nyl3k")])
+job_chance = 0.48

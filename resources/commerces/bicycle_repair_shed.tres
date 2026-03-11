@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=9 format=3 uid="uid://c2wo6q83ceyhk"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_an164"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_5fl6b"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="3_xypu3"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_srhx5"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="5_hbgkc"]
+[ext_resource type="Resource" uid="uid://c3wcemmt5rucx" path="res://resources/jobs/stocking.tres" id="6_e877j"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="7_nb2wa"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_a8s23"]
+
+[resource]
+script = ExtResource("8_a8s23")
+id = &"bicycle_repair_shed"
+display_name = "Bicycle Repair Shed"
+description = "Tools on hooks, parts in bins, and a faint smell of optimism and rubber."
+icon = ExtResource("1_an164")
+opening_hours = "Mon–Fri 10:00–18:00 · Sat 10:00–14:00 · Sun closed"
+items = Array[ExtResource("2_5fl6b")]([ExtResource("3_xypu3")])
+possible_jobs = Array[ExtResource("4_srhx5")]([ExtResource("5_hbgkc"), ExtResource("6_e877j"), ExtResource("7_nb2wa")])
+job_chance = 0.44

@@ -1,0 +1,78 @@
+[gd_resource type="MeshLibrary" load_steps=11 format=3 uid="uid://c7qv0sctgifay"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_urywv"]
+transparency = 1
+albedo_color = Color(0.043137256, 0.79607844, 0.22745098, 0.62352943)
+
+[sub_resource type="BoxMesh" id="BoxMesh_a2odw"]
+material = SubResource("StandardMaterial3D_urywv")
+size = Vector3(1, 0.001, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iidx6"]
+transparency = 1
+albedo_color = Color(0.12156863, 0.22745098, 1, 0.59607846)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vluqf"]
+material = SubResource("StandardMaterial3D_iidx6")
+size = Vector3(1, 0.001, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a2odw"]
+transparency = 1
+albedo_color = Color(1, 0.9490196, 0.23921569, 0.7019608)
+
+[sub_resource type="BoxMesh" id="BoxMesh_iidx6"]
+material = SubResource("StandardMaterial3D_a2odw")
+size = Vector3(1, 0.001, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vluqf"]
+transparency = 1
+albedo_color = Color(1, 0.6117647, 1, 0.6666667)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mp1ud"]
+material = SubResource("StandardMaterial3D_vluqf")
+size = Vector3(1, 0.001, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mp1ud"]
+transparency = 1
+albedo_color = Color(0.41568628, 1, 1, 0.7411765)
+
+[sub_resource type="BoxMesh" id="BoxMesh_k1y5e"]
+material = SubResource("StandardMaterial3D_mp1ud")
+size = Vector3(1, 0.001, 1)
+
+[resource]
+item/0/name = "residential"
+item/0/mesh = SubResource("BoxMesh_a2odw")
+item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/0/mesh_cast_shadow = 1
+item/0/shapes = []
+item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/0/navigation_layers = 1
+item/1/name = "commercial"
+item/1/mesh = SubResource("BoxMesh_vluqf")
+item/1/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/1/mesh_cast_shadow = 1
+item/1/shapes = []
+item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/1/navigation_layers = 1
+item/2/name = "industrial"
+item/2/mesh = SubResource("BoxMesh_iidx6")
+item/2/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/2/mesh_cast_shadow = 1
+item/2/shapes = []
+item/2/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/2/navigation_layers = 1
+item/3/name = "park"
+item/3/mesh = SubResource("BoxMesh_mp1ud")
+item/3/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/3/mesh_cast_shadow = 1
+item/3/shapes = []
+item/3/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/3/navigation_layers = 1
+item/4/name = "suburban"
+item/4/mesh = SubResource("BoxMesh_k1y5e")
+item/4/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/4/mesh_cast_shadow = 1
+item/4/shapes = []
+item/4/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/4/navigation_layers = 1

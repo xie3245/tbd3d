@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://olyvistro0uh"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_nf04o"]
+
+[resource]
+script = ExtResource("1_nf04o")
+id = &"venue_attendant"
+titles = PackedStringArray("Ticketing", "Guest Assistance", "Floor Attendant", "Room Reset")
+snippet_pool = PackedStringArray("A quick check-in keeps the line moving.", "Someone whispers a happy \"thank you\" and hurries in.", "Rows straighten up in record time.", "A cool poster gets noticed on the way past.")
+pay_min = 1.4
+pay_max = 2.6
+energy_cost = 110
+skills = PackedStringArray("customer_service", "endurance")

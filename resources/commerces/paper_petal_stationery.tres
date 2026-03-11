@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=9 format=3 uid="uid://8l7h1lsc2gcd"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_dy4bm"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_vr8kx"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_3785j"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_dlefc"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="5_hfiea"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="6_pd1iw"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="7_b3he0"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_atg2t"]
+
+[resource]
+script = ExtResource("8_atg2t")
+id = &"paper_petal_stationery"
+display_name = "Paper & Petal Stationery"
+description = "Crisp notebooks, fancy pens, and a suspiciously soothing silence near the postcard rack."
+icon = ExtResource("1_dy4bm")
+opening_hours = "Mon–Fri 09:00–18:00 · Sat 10:00–16:00 · Sun closed"
+items = Array[ExtResource("2_vr8kx")]([ExtResource("3_3785j")])
+possible_jobs = Array[ExtResource("4_dlefc")]([ExtResource("5_hfiea"), ExtResource("6_pd1iw"), ExtResource("7_b3he0")])
+job_chance = 0.46

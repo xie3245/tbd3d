@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=9 format=3 uid="uid://dmuo7qgfvqbta"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_2abbw"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_f8kon"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_107k5"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_hwpuk"]
+[ext_resource type="Resource" uid="uid://dtxpnhxaw3hp1" path="res://resources/jobs/reception.tres" id="5_lf0bp"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="6_r861c"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="7_oyub8"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_63ycy"]
+
+[resource]
+script = ExtResource("8_63ycy")
+id = &"town_hall_annex"
+display_name = "Town Hall Annex"
+description = "Forms, stamps, and a waiting room that runs on polite smiles and quiet patience."
+icon = ExtResource("1_2abbw")
+opening_hours = "Mon–Fri 08:30–16:30 · Thu until 19:00 · Sat/Sun closed"
+items = Array[ExtResource("2_f8kon")]([ExtResource("3_107k5")])
+possible_jobs = Array[ExtResource("4_hwpuk")]([ExtResource("5_lf0bp"), ExtResource("6_r861c"), ExtResource("7_oyub8")])
+job_chance = 0.36

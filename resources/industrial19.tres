@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Factory" load_steps=3 format=3 uid="uid://dp7rexbgjl7ir"]
+
+[ext_resource type="PackedScene" uid="uid://caw6xfr8hm2lf" path="res://industrial/Models/GLB format/building-t.glb" id="1_3lkbt"]
+[ext_resource type="Script" uid="uid://dr3vftb07knqt" path="res://scripts/factoryResource.gd" id="2_6x48o"]
+
+[resource]
+script = ExtResource("2_6x48o")
+model = ExtResource("1_3lkbt")
+metadata/_custom_type_script = "uid://bobsdsks4v5xd"

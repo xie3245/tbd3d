@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemDef" load_steps=3 format=3 uid="uid://by0c7oucukd4m"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_nesex"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_ti1ls"]
+
+[resource]
+script = ExtResource("2_ti1ls")
+id = &"chips"
+display_name = "Chips"
+description = "Crunch now, regret later."
+icon = ExtResource("1_nesex")
+money_cost = 3
+need_type = 2
+need_amount = 8

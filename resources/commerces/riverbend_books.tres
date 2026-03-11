@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=10 format=3 uid="uid://ccha1pstc0p8v"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_xeet0"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_8ised"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_m5qja"]
+[ext_resource type="Resource" uid="uid://dmf61llv4bsfy" path="res://resources/items/pastry.tres" id="4_xsm0x"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="5_chafb"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="6_xe47e"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="7_aibsu"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="8_e48qj"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="9_0dg8x"]
+
+[resource]
+script = ExtResource("9_0dg8x")
+id = &"riverbend_books"
+display_name = "Riverbend Book Nook"
+description = "Quiet shelves, excellent recommendations, and a cat that seems employed but never clocks in."
+icon = ExtResource("1_xeet0")
+opening_hours = "Mon–Fri 09:00–18:00 · Sat 10:00–15:00 · Sun closed"
+items = Array[ExtResource("2_8ised")]([ExtResource("3_m5qja"), ExtResource("4_xsm0x")])
+possible_jobs = Array[ExtResource("5_chafb")]([ExtResource("6_xe47e"), ExtResource("7_aibsu"), ExtResource("8_e48qj")])
+job_chance = 0.42

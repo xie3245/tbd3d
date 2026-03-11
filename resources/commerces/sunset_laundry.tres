@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=10 format=3 uid="uid://bym35b0im7axf"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_qngds"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_kvlt4"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_8dfm7"]
+[ext_resource type="Resource" uid="uid://by0c7oucukd4m" path="res://resources/items/chips.tres" id="4_1h2tj"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="5_0glf7"]
+[ext_resource type="Resource" uid="uid://b4m5cii3jwjcx" path="res://resources/jobs/facility_attendant.tres" id="6_7cdou"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="7_3cl4l"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="8_0a1a2"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="9_8bih0"]
+
+[resource]
+script = ExtResource("9_8bih0")
+id = &"sunset_laundry"
+display_name = "Sunset Laundry"
+description = "A steady spin-cycle soundtrack, clean counters, and a bulletin board full of tiny dramas."
+icon = ExtResource("1_qngds")
+opening_hours = "Mon–Fri 07:00–21:00 · Sat 08:00–20:00 · Sun 10:00–18:00"
+items = Array[ExtResource("2_kvlt4")]([ExtResource("3_8dfm7"), ExtResource("4_1h2tj")])
+possible_jobs = Array[ExtResource("5_0glf7")]([ExtResource("6_7cdou"), ExtResource("7_3cl4l"), ExtResource("8_0a1a2")])
+job_chance = 0.55

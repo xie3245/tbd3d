@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=9 format=3 uid="uid://xj3wp2mi8iog"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_bc2qp"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_il0lt"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_bc178"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_3wlq6"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="5_v857w"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="6_k4n0n"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="7_1kpuc"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_e6ch5"]
+
+[resource]
+script = ExtResource("8_e6ch5")
+id = &"glass_key_locksmith"
+display_name = "Glass & Key Locksmith"
+description = "Small keys, big focus, and the quiet confidence of a place that solves problems quickly."
+icon = ExtResource("1_bc2qp")
+opening_hours = "Mon–Fri 09:00–17:30 · Sat 10:00–13:00 · Sun closed"
+items = Array[ExtResource("2_il0lt")]([ExtResource("3_bc178")])
+possible_jobs = Array[ExtResource("4_3wlq6")]([ExtResource("5_v857w"), ExtResource("6_k4n0n"), ExtResource("7_1kpuc")])
+job_chance = 0.4

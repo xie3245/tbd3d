@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://ct2k013wg8h6p"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_kewaq"]
+
+[resource]
+script = ExtResource("1_kewaq")
+id = &"parcel_handling"
+titles = PackedStringArray("Counter Scan", "Backroom Sort", "Labeling", "Parcel Handling")
+snippet_pool = PackedStringArray("Boxes stack like building blocks.", "Labels scan with a satisfying rhythm.", "\"That was fast!\" says an impressed customer.", "Everything ends up in the right place on the first try.")
+pay_min = 1.4
+pay_max = 2.6
+energy_cost = 140
+skills = PackedStringArray("focus", "endurance")

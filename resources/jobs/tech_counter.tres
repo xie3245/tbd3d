@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://bqt8n6h4l1ooh"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_8tv4b"]
+
+[resource]
+script = ExtResource("1_8tv4b")
+id = &"tech_counter"
+titles = PackedStringArray("Service Counter", "Device Intake", "Parts Sorting", "Accessory Fit")
+snippet_pool = PackedStringArray("A protective layer goes on with zero bubbles.", "Labels end up so neat they look official.", "\"That was easy—thanks,\" says a relieved customer.", "Parts sort themselves like a puzzle falling into place.")
+pay_min = 1.8
+pay_max = 3.0
+energy_cost = 190
+skills = PackedStringArray("tech", "focus")

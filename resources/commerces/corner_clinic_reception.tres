@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=8 format=3 uid="uid://bnxb8e2qf87g6"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_34s23"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_fhg4u"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_2cela"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_xp2e2"]
+[ext_resource type="Resource" uid="uid://dtxpnhxaw3hp1" path="res://resources/jobs/reception.tres" id="5_qkea1"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="6_8xcjy"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="7_216md"]
+
+[resource]
+script = ExtResource("7_216md")
+id = &"corner_clinic_reception"
+display_name = "Corner Clinic Reception"
+description = "Soft lighting, calm voices, and clipboards that multiply when nobody is watching."
+icon = ExtResource("1_34s23")
+opening_hours = "Mon–Fri 08:00–17:00 · Sat 09:00–12:00 · Sun closed"
+items = Array[ExtResource("2_fhg4u")]([ExtResource("3_2cela")])
+possible_jobs = Array[ExtResource("4_xp2e2")]([ExtResource("5_qkea1"), ExtResource("6_8xcjy")])
+job_chance = 0.38

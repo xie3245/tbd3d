@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemDef" load_steps=3 format=3 uid="uid://dlap05bhgj0r"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_e8dc2"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_3jgi7"]
+
+[resource]
+script = ExtResource("2_3jgi7")
+id = &"energy_drink"
+display_name = "Energy Drink"
+description = "Fast boost, questionable life choice."
+icon = ExtResource("1_e8dc2")
+money_cost = 6
+need_amount = 18

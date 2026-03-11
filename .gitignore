@@ -1,0 +1,25 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Import metadata
+.import/
+
+# Mono / C#
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Optional: local export/build output
+build/
+exports/
+
+# temporarily ignore models and sprites
+models
+industrial

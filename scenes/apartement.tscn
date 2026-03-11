@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b63aaron2biwu"]
+
+[ext_resource type="Script" uid="uid://lubm6wvxn1ke" path="res://scripts/apartmentInstance.gd" id="1_1qe8j"]
+
+[node name="Apartement" type="Node3D"]
+script = ExtResource("1_1qe8j")

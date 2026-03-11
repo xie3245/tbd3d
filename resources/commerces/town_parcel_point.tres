@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=11 format=3 uid="uid://c0tq3v5td4h3g"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_jamua"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_wsdcv"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="3_j4n6c"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="4_f57b1"]
+[ext_resource type="Resource" uid="uid://c34f4b6lvt031" path="res://resources/items/protein_bar.tres" id="5_5x5ag"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="6_xo4k2"]
+[ext_resource type="Resource" uid="uid://ct2k013wg8h6p" path="res://resources/jobs/parcel_handling.tres" id="7_ttpj7"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="8_7x4ae"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="9_0jjdv"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="10_h4c5o"]
+
+[resource]
+script = ExtResource("10_h4c5o")
+id = &"town_parcel_point"
+display_name = "Town Parcel Point"
+description = "Stacks of boxes, quick scans, and a line that always moves faster than it looks."
+icon = ExtResource("1_jamua")
+opening_hours = "Mon–Fri 08:00–18:30 · Sat 09:00–14:00 · Sun closed"
+items = Array[ExtResource("2_wsdcv")]([ExtResource("3_j4n6c"), ExtResource("4_f57b1"), ExtResource("5_5x5ag")])
+possible_jobs = Array[ExtResource("6_xo4k2")]([ExtResource("7_ttpj7"), ExtResource("8_7x4ae"), ExtResource("9_0jjdv")])
+job_chance = 0.7

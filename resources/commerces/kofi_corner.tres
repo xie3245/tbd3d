@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=15 format=3 uid="uid://cmomt5ugrnmvo"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_k4opd"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_incb2"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_f8re7"]
+[ext_resource type="Resource" uid="uid://clt5m1wmrd16" path="res://resources/items/bagel.tres" id="4_0rlyw"]
+[ext_resource type="Resource" uid="uid://6w8gjismn7uy" path="res://resources/items/sandwich.tres" id="4_ttc5j"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="5_0rlyw"]
+[ext_resource type="Resource" uid="uid://dmf61llv4bsfy" path="res://resources/items/pastry.tres" id="5_lffor"]
+[ext_resource type="Resource" uid="uid://buhq1aa0i1yfe" path="res://resources/jobs/counter_service.tres" id="6_lffor"]
+[ext_resource type="Resource" uid="uid://1cdwj8cwdmhl" path="res://resources/items/muffin.tres" id="6_tff3j"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="7_tff3j"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="8_u3l1i"]
+[ext_resource type="Resource" uid="uid://82kdv0x2ehw8" path="res://resources/jobs/dish_station.tres" id="9_i8f4g"]
+[ext_resource type="Resource" uid="uid://cmk1h5k5dxtg6" path="res://resources/jobs/prep_cook.tres" id="9_u3l1i"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="10_7oead"]
+
+[resource]
+script = ExtResource("10_7oead")
+id = &"kofi_corner"
+display_name = "Kofi Corner"
+description = "A small café with a loud grinder, quiet regulars, and exactly one table that’s always taken."
+icon = ExtResource("1_k4opd")
+opening_hours = "Mon–Fri 06:30–18:30 · Sat 08:00–16:00 · Sun 09:00–14:00"
+items = Array[ExtResource("2_incb2")]([ExtResource("3_f8re7"), ExtResource("4_ttc5j"), ExtResource("4_0rlyw"), ExtResource("5_lffor"), ExtResource("6_tff3j")])
+possible_jobs = Array[ExtResource("5_0rlyw")]([ExtResource("9_u3l1i"), ExtResource("6_lffor"), ExtResource("7_tff3j"), ExtResource("8_u3l1i"), ExtResource("9_i8f4g")])
+job_chance = 0.8

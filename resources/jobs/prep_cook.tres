@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://cmk1h5k5dxtg6"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_wt5im"]
+
+[resource]
+script = ExtResource("1_wt5im")
+id = &"prep_cook"
+titles = PackedStringArray("Prep Cook", "Kitchen Prep", "Food Prep Support", "Line Prep")
+snippet_pool = PackedStringArray("Everything gets chopped, sorted, and lined up just in time.", "The rush hits, but the prep holds together.", "A station stays clean enough to feel professional.", "You keep the line moving without dropping the rhythm.")
+pay_min = 1.4
+pay_max = 2.5
+energy_cost = 150
+skills = PackedStringArray("routine", "focus")

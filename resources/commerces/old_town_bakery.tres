@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=14 format=3 uid="uid://ce7sg0dyhbdrd"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_q1ft3"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_ya2ao"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_2rpcr"]
+[ext_resource type="Resource" uid="uid://6w8gjismn7uy" path="res://resources/items/sandwich.tres" id="4_ay0cy"]
+[ext_resource type="Resource" uid="uid://clt5m1wmrd16" path="res://resources/items/bagel.tres" id="5_yv0om"]
+[ext_resource type="Resource" uid="uid://dmf61llv4bsfy" path="res://resources/items/pastry.tres" id="6_vjyl3"]
+[ext_resource type="Resource" uid="uid://1cdwj8cwdmhl" path="res://resources/items/muffin.tres" id="7_fqffk"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="8_sv87r"]
+[ext_resource type="Resource" uid="uid://cmk1h5k5dxtg6" path="res://resources/jobs/prep_cook.tres" id="9_dc6w3"]
+[ext_resource type="Resource" uid="uid://buhq1aa0i1yfe" path="res://resources/jobs/counter_service.tres" id="10_cprac"]
+[ext_resource type="Resource" uid="uid://82kdv0x2ehw8" path="res://resources/jobs/dish_station.tres" id="11_qexjl"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="12_uynkb"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="13_quunj"]
+
+[resource]
+script = ExtResource("13_quunj")
+id = &"old_town_bakery"
+display_name = "Old Town Bakery"
+description = "Warm air, quick lines, and the mysterious ability to sell out of everything before noon."
+icon = ExtResource("1_q1ft3")
+opening_hours = "Mon–Fri 06:00–13:00 · Sat 06:30–12:00 · Sun closed"
+items = Array[ExtResource("2_ya2ao")]([ExtResource("3_2rpcr"), ExtResource("4_ay0cy"), ExtResource("5_yv0om"), ExtResource("6_vjyl3"), ExtResource("7_fqffk")])
+possible_jobs = Array[ExtResource("8_sv87r")]([ExtResource("9_dc6w3"), ExtResource("10_cprac"), ExtResource("11_qexjl"), ExtResource("12_uynkb")])
+job_chance = 0.72

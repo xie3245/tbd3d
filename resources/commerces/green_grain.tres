@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=14 format=3 uid="uid://dnaduuaa4ib8t"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_4l37j"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_55drp"]
+[ext_resource type="Resource" uid="uid://6w8gjismn7uy" path="res://resources/items/sandwich.tres" id="3_lwi68"]
+[ext_resource type="Resource" uid="uid://b4b1qa3wtevor" path="res://resources/items/fruit_cup.tres" id="4_ecydh"]
+[ext_resource type="Resource" uid="uid://j6hgb4eveo4t" path="res://resources/items/salad_bowl.tres" id="5_au4rg"]
+[ext_resource type="Resource" uid="uid://c34f4b6lvt031" path="res://resources/items/protein_bar.tres" id="6_knk25"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="7_o1jh3"]
+[ext_resource type="Resource" uid="uid://cmk1h5k5dxtg6" path="res://resources/jobs/prep_cook.tres" id="8_rdp0o"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="9_j6rss"]
+[ext_resource type="Resource" uid="uid://c3wcemmt5rucx" path="res://resources/jobs/stocking.tres" id="10_bfrij"]
+[ext_resource type="Resource" uid="uid://uafi6d6ossq0" path="res://resources/jobs/quality_check.tres" id="11_vuxiw"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="12_fruy7"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="13_qoqwt"]
+
+[resource]
+script = ExtResource("13_qoqwt")
+id = &"green_grain"
+display_name = "Green & Grain"
+description = "A tidy grocery where the fruit display looks like it was staged for a photo shoot."
+icon = ExtResource("1_4l37j")
+opening_hours = "Mon–Sat 07:00–20:00 · Sun closed"
+items = Array[ExtResource("2_55drp")]([ExtResource("3_lwi68"), ExtResource("4_ecydh"), ExtResource("5_au4rg"), ExtResource("6_knk25")])
+possible_jobs = Array[ExtResource("7_o1jh3")]([ExtResource("8_rdp0o"), ExtResource("9_j6rss"), ExtResource("10_bfrij"), ExtResource("11_vuxiw"), ExtResource("12_fruy7")])
+job_chance = 0.78

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=10 format=3 uid="uid://cbvavbi83loag"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_ib70a"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_3mns6"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="3_wwua6"]
+[ext_resource type="Resource" uid="uid://c34f4b6lvt031" path="res://resources/items/protein_bar.tres" id="4_dkoxs"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="5_xupnh"]
+[ext_resource type="Resource" uid="uid://b4m5cii3jwjcx" path="res://resources/jobs/facility_attendant.tres" id="6_m68yy"]
+[ext_resource type="Resource" uid="uid://dtxpnhxaw3hp1" path="res://resources/jobs/reception.tres" id="7_yxhh7"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="8_3pjdi"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="9_t5pam"]
+
+[resource]
+script = ExtResource("9_t5pam")
+id = &"metrofit_gym"
+display_name = "MetroFit Gym"
+description = "A front desk with calm energy, clean lines, and motivational posters that are very serious about it."
+icon = ExtResource("1_ib70a")
+opening_hours = "Mon–Fri 06:00–22:00 · Sat 08:00–20:00 · Sun 09:00–18:00"
+items = Array[ExtResource("2_3mns6")]([ExtResource("3_wwua6"), ExtResource("4_dkoxs")])
+possible_jobs = Array[ExtResource("5_xupnh")]([ExtResource("6_m68yy"), ExtResource("7_yxhh7"), ExtResource("8_3pjdi")])
+job_chance = 0.52

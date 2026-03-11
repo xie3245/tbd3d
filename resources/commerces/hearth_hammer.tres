@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=10 format=3 uid="uid://r8a14aooafpa"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_npjt2"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_qijbs"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="3_8jbxc"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_qrvj6"]
+[ext_resource type="Resource" uid="uid://c3wcemmt5rucx" path="res://resources/jobs/stocking.tres" id="5_ypu1c"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="6_pgnmq"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="7_3ak2h"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="8_3ukft"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="9_8ta8g"]
+
+[resource]
+script = ExtResource("9_8ta8g")
+id = &"hearth_hammer"
+display_name = "Hearth & Hammer"
+description = "A hardware shop where every aisle feels like a small quest with a satisfying ending."
+icon = ExtResource("1_npjt2")
+opening_hours = "Mon–Fri 08:00–18:00 · Sat 08:00–16:00 · Sun closed"
+items = Array[ExtResource("2_qijbs")]([ExtResource("3_8jbxc")])
+possible_jobs = Array[ExtResource("4_qrvj6")]([ExtResource("5_ypu1c"), ExtResource("6_pgnmq"), ExtResource("7_3ak2h"), ExtResource("8_3ukft")])
+job_chance = 0.55

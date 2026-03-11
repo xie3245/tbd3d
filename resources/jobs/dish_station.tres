@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://82kdv0x2ehw8"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_860id"]
+
+[resource]
+script = ExtResource("1_860id")
+id = &"dish_station"
+titles = PackedStringArray("Dish Station", "Wash Station", "Kitchen Support", "Back-of-House Support")
+snippet_pool = PackedStringArray("Rinse, stack, repeat—oddly calming.", "Clean plates return and morale improves.", "Cutlery comes out shining like new.", "Stubborn residue finally gives up.")
+pay_min = 1.2
+pay_max = 2.0
+energy_cost = 150
+skills = PackedStringArray("endurance", "routine")

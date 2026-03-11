@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemDef" load_steps=3 format=3 uid="uid://01jhubghadqc"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_0bhbm"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_l0ywy"]
+
+[resource]
+script = ExtResource("2_l0ywy")
+id = &"private_booth"
+display_name = "Private Booth"
+description = "Basic overnight rest."
+icon = ExtResource("1_0bhbm")
+money_cost = 15
+need_type = 1
+need_amount = 45

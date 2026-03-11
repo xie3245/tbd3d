@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://b4m5cii3jwjcx"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_nvwak"]
+
+[resource]
+script = ExtResource("1_nvwak")
+id = &"facility_attendant"
+titles = PackedStringArray("Facility Attendant", "Supply Restock", "Front Desk Support", "Equipment Care")
+snippet_pool = PackedStringArray("Fresh supplies appear at exactly the right moment.", "\"This place is always so clean,\" says a happy visitor.", "The front desk runs smoothly all session.", "A small fix prevents a bigger problem later.")
+pay_min = 1.4
+pay_max = 2.6
+energy_cost = 120
+skills = PackedStringArray("routine", "endurance")

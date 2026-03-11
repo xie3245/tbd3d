@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CommercialBuilding" load_steps=3 format=3 uid="uid://c8ce3b1seovg3"]
+
+[ext_resource type="PackedScene" uid="uid://csd0n4uiy44j5" path="res://models/commercial_buildings/low-detail-building-m.glb" id="1_gpuif"]
+[ext_resource type="Script" uid="uid://cil6ujdt6m1c4" path="res://scripts/commercialBuildingResource.gd" id="2_gpuif"]
+
+[resource]
+script = ExtResource("2_gpuif")
+model = ExtResource("1_gpuif")
+metadata/_custom_type_script = "uid://brt4u758qnimc"

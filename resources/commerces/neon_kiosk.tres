@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=13 format=3 uid="uid://j4364sn57khn"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_alkys"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_5o588"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_sw2mo"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="4_q7ohn"]
+[ext_resource type="Resource" uid="uid://by0c7oucukd4m" path="res://resources/items/chips.tres" id="5_12kuv"]
+[ext_resource type="Resource" uid="uid://ck7eydgtedfbr" path="res://resources/items/instant_noodles.tres" id="6_cro66"]
+[ext_resource type="Resource" uid="uid://c34f4b6lvt031" path="res://resources/items/protein_bar.tres" id="7_trvye"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="8_8a6xp"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="9_hbf14"]
+[ext_resource type="Resource" uid="uid://c3wcemmt5rucx" path="res://resources/jobs/stocking.tres" id="10_ug6dr"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="11_ahmbm"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="12_gsune"]
+
+[resource]
+script = ExtResource("12_gsune")
+id = &"neon_kiosk"
+display_name = "Neon Kiosk"
+description = "Bright lights, tiny shelves, and a surprising amount of local news exchanged at the counter."
+icon = ExtResource("1_alkys")
+opening_hours = "Daily 07:00–23:00"
+items = Array[ExtResource("2_5o588")]([ExtResource("3_sw2mo"), ExtResource("4_q7ohn"), ExtResource("5_12kuv"), ExtResource("6_cro66"), ExtResource("7_trvye")])
+possible_jobs = Array[ExtResource("8_8a6xp")]([ExtResource("9_hbf14"), ExtResource("10_ug6dr"), ExtResource("11_ahmbm")])
+job_chance = 0.75

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://dvirexeiam8ea"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_ep6ix"]
+
+[resource]
+script = ExtResource("1_ep6ix")
+id = &"cleaning"
+titles = PackedStringArray("Cleanup", "Sanitation Support", "Floor Care", "Facility Reset")
+snippet_pool = PackedStringArray("The place ends up sparkling like a showroom.", "Clean lines and tidy corners feel strangely rewarding.", "A mop glides like it has its own plan.", "A lost pen turns up like a tiny prize.")
+pay_min = 1.2
+pay_max = 2.2
+energy_cost = 140
+skills = PackedStringArray("endurance", "focus")

@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cqi60d7r2gwm6"]
+
+[ext_resource type="Script" uid="uid://chey2k01t4da5" path="res://scripts/audio/audioManager.gd" id="1_723ne"]
+[ext_resource type="AudioStream" uid="uid://cwfpthxui6n3m" path="res://sounds/coins.wav" id="2_jp66d"]
+[ext_resource type="AudioStream" uid="uid://x5c0ytnk0f0" path="res://sounds/notification.ogg" id="3_f5a2e"]
+
+[node name="AudioManager" type="Node"]
+script = ExtResource("1_723ne")
+
+[node name="moneyGain" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_jp66d")
+bus = &"SFX"
+
+[node name="moneyLoss" type="AudioStreamPlayer" parent="."]
+bus = &"SFX"
+
+[node name="notification" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_f5a2e")
+bus = &"SFX"

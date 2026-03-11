@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=9 format=3 uid="uid://bfhhs8iarwtoa"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_lqi00"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_klr6c"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="3_ctmk6"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_okd4u"]
+[ext_resource type="Resource" uid="uid://bqt8n6h4l1ooh" path="res://resources/jobs/tech_counter.tres" id="5_0xrpb"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="6_n2yre"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="7_5edr7"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="8_sqvej"]
+
+[resource]
+script = ExtResource("8_sqvej")
+id = &"fixit_tech"
+display_name = "FixIt Tech"
+description = "Repairs, accessories, and a counter where every story begins with “It just stopped.”"
+icon = ExtResource("1_lqi00")
+opening_hours = "Mon–Fri 10:00–19:00 · Sat 10:00–16:00 · Sun closed"
+items = Array[ExtResource("2_klr6c")]([ExtResource("3_ctmk6")])
+possible_jobs = Array[ExtResource("4_okd4u")]([ExtResource("5_0xrpb"), ExtResource("6_n2yre"), ExtResource("7_5edr7")])
+job_chance = 0.62

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=10 format=3 uid="uid://drf7avff5hn5e"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_s58xi"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_y7d0u"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_r3mhk"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="4_asoe0"]
+[ext_resource type="Resource" uid="uid://uafi6d6ossq0" path="res://resources/jobs/quality_check.tres" id="5_0jts2"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="6_gp6vh"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="7_fc7qh"]
+[ext_resource type="Resource" uid="uid://resnp3avt1jp" path="res://resources/jobs/delivery.tres" id="8_fkq6d"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="9_nhyiw"]
+
+[resource]
+script = ExtResource("9_nhyiw")
+id = &"evergreen_florist"
+display_name = "Evergreen Florist"
+description = "Fresh arrangements, careful hands, and ribbons that somehow tie themselves into knots."
+icon = ExtResource("1_s58xi")
+opening_hours = "Mon–Fri 09:00–18:00 · Sat 09:00–16:00 · Sun 10:00–13:00"
+items = Array[ExtResource("2_y7d0u")]([ExtResource("3_r3mhk")])
+possible_jobs = Array[ExtResource("4_asoe0")]([ExtResource("5_0jts2"), ExtResource("6_gp6vh"), ExtResource("7_fc7qh"), ExtResource("8_fkq6d")])
+job_chance = 0.5

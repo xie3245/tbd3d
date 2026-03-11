@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemDef" load_steps=3 format=3 uid="uid://daut8ayav6b8g"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_13yyq"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_cl7mq"]
+
+[resource]
+script = ExtResource("2_cl7mq")
+id = &"coffee"
+display_name = "Coffee"
+description = "A quick caffeine boost."
+icon = ExtResource("1_13yyq")
+money_cost = 5
+need_amount = 12

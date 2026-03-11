@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://f2aut8dh315g"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_w2la1"]
+
+[resource]
+script = ExtResource("1_w2la1")
+id = &"paperwork"
+titles = PackedStringArray("Document Sorting", "Filing", "Records Support", "Scanning")
+snippet_pool = PackedStringArray("Alphabetical order starts to feel like art.", "The right document appears on the first try.", "The scanner behaves all day. A miracle.", "The stack disappears and the desk looks proud.")
+pay_min = 1.4
+pay_max = 2.6
+energy_cost = 160
+skills = PackedStringArray("admin", "focus")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://dg22juvslr1jy"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_fgbaa"]
+
+[resource]
+script = ExtResource("1_fgbaa")
+id = &"cashier"
+titles = PackedStringArray("Cashier", "Register Operator", "Front Counter", "Checkout Attendant")
+snippet_pool = PackedStringArray("Exact change appears like magic.", "A familiar regular shows up with a friendly nod.", "One small purchase turns into a tiny adventure.", "The receipt tears perfectly on the first try.")
+pay_max = 1.6
+energy_cost = 80
+skills = PackedStringArray("customer_service", "focus")

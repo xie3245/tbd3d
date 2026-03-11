@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=13 format=3 uid="uid://clt6omccxtlkc"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_0v8aj"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_l6yb5"]
+[ext_resource type="Resource" uid="uid://01jhubghadqc" path="res://resources/items/private_booth.tres" id="3_bn88w"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_ie2kb"]
+[ext_resource type="Resource" uid="uid://dlap05bhgj0r" path="res://resources/items/energy_drink.tres" id="4_bn88w"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="5_h2rqv"]
+[ext_resource type="Resource" uid="uid://by0c7oucukd4m" path="res://resources/items/chips.tres" id="5_ie2kb"]
+[ext_resource type="Resource" uid="uid://ck7eydgtedfbr" path="res://resources/items/instant_noodles.tres" id="6_bn88w"]
+[ext_resource type="Resource" uid="uid://4mea5ypuaw67" path="res://resources/jobs/service_attendant.tres" id="6_e2gpi"]
+[ext_resource type="Resource" uid="uid://dg22juvslr1jy" path="res://resources/jobs/cashier.tres" id="7_6dqp4"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="8_fv1dl"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="9_roegd"]
+
+[resource]
+script = ExtResource("9_roegd")
+id = &"brightbyte_net_cafe"
+display_name = "BrightByte Net Café"
+description = "Keyboards click, headsets hum, and the snack shelf quietly funds the whole operation."
+icon = ExtResource("1_0v8aj")
+opening_hours = "Daily 12:00–22:00"
+items = Array[ExtResource("2_l6yb5")]([ExtResource("3_bn88w"), ExtResource("3_ie2kb"), ExtResource("4_bn88w"), ExtResource("5_ie2kb"), ExtResource("6_bn88w")])
+possible_jobs = Array[ExtResource("5_h2rqv")]([ExtResource("6_e2gpi"), ExtResource("7_6dqp4"), ExtResource("8_fv1dl")])
+job_chance = 0.58

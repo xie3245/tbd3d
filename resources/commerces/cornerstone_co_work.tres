@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="Commerce" load_steps=11 format=3 uid="uid://kicdc8x3rbmf"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_nbvqk"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_1jude"]
+[ext_resource type="Resource" uid="uid://daut8ayav6b8g" path="res://resources/items/coffee.tres" id="3_28yu6"]
+[ext_resource type="Resource" uid="uid://6w8gjismn7uy" path="res://resources/items/sandwich.tres" id="4_pn86t"]
+[ext_resource type="Resource" uid="uid://c34f4b6lvt031" path="res://resources/items/protein_bar.tres" id="5_ifj4c"]
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="6_1hld0"]
+[ext_resource type="Resource" uid="uid://dtxpnhxaw3hp1" path="res://resources/jobs/reception.tres" id="7_rhnir"]
+[ext_resource type="Resource" uid="uid://f2aut8dh315g" path="res://resources/jobs/paperwork.tres" id="8_6ief4"]
+[ext_resource type="Resource" uid="uid://dvirexeiam8ea" path="res://resources/jobs/cleaning.tres" id="9_j8dlo"]
+[ext_resource type="Script" uid="uid://ckd6p5xhwc8vp" path="res://scripts/resources/commerce.gd" id="10_erqxh"]
+
+[resource]
+script = ExtResource("10_erqxh")
+id = &"cornerstone_co_work"
+display_name = "Cornerstone Co-Work"
+description = "Clean desks, quiet ambition, and a coffee machine that gets more praise than the presentations."
+icon = ExtResource("1_nbvqk")
+opening_hours = "Mon–Fri 08:00–20:00 · Sat 10:00–16:00 · Sun closed"
+items = Array[ExtResource("2_1jude")]([ExtResource("3_28yu6"), ExtResource("4_pn86t"), ExtResource("5_ifj4c")])
+possible_jobs = Array[ExtResource("6_1hld0")]([ExtResource("7_rhnir"), ExtResource("8_6ief4"), ExtResource("9_j8dlo")])
+job_chance = 0.41

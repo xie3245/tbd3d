@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemDef" load_steps=3 format=3 uid="uid://b4b1qa3wtevor"]
+
+[ext_resource type="Texture2D" uid="uid://vjsfejxl1ewf" path="res://sprites/store.png" id="1_lf3j4"]
+[ext_resource type="Script" uid="uid://cudom65uger6" path="res://scripts/resources/itemDef.gd" id="2_c52vn"]
+
+[resource]
+script = ExtResource("2_c52vn")
+id = &"fruit_cup"
+display_name = "Fruit Cup"
+description = "Fresh enough to feel responsible."
+icon = ExtResource("1_lf3j4")
+money_cost = 12
+need_type = 2
+need_amount = 13

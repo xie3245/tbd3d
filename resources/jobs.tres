@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="Jobs" load_steps=2 format=3 uid="uid://dw2x8e8d6rvpy"]
+
+[ext_resource type="Script" uid="uid://w4yar4o7cawx" path="res://scripts/resources/jobs.gd" id="1_2dfs0"]
+
+[resource]
+script = ExtResource("1_2dfs0")
+title = Array[String](["Cashier Shift", "Shelf Stocking", "Flyer Handout", "Cleaning Crew", "Warehouse Picker", "Event Setup Helper", "Reception Desk Relief", "Barista Assistant"])
+metadata/_custom_type_script = "uid://w4yar4o7cawx"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="JobDef" load_steps=2 format=3 uid="uid://dtxpnhxaw3hp1"]
+
+[ext_resource type="Script" uid="uid://bwk0mmjmvpre5" path="res://scripts/resources/jobDef.gd" id="1_4g7yy"]
+
+[resource]
+script = ExtResource("1_4g7yy")
+id = &"reception"
+titles = PackedStringArray("Reception Desk", "Front Desk", "Visitor Check-in", "Phone Desk")
+snippet_pool = PackedStringArray("The phone rings the moment the chair squeaks.", "The lobby stays calm and orderly.", "A compliment lands on the neat handwriting.", "Directions get delivered with confident politeness.")
+pay_min = 1.4
+pay_max = 2.4
+energy_cost = 90
+skills = PackedStringArray("admin", "customer_service")
